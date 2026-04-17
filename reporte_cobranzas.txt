@@ -1,0 +1,17 @@
+REPORTE DE COBRANZAS
+========================================
+
+Total de registros: 7
+Pagadas: 2
+Pendientes no vencidas: 2
+Vencidas: 3
+
+Total pagado: 800,000.00
+Total pendiente: 600,000.00
+Total vencido: 1,190,000.00
+
+DETALLE DE CUOTAS VENCIDAS
+----------------------------------------
+Nombre: Juan Perez | Vencimiento: 2026-04-01 | Monto: 350,000.00 | Estado: pendiente
+Nombre: Carlos Diaz | Vencimiento: 2026-03-20 | Monto: 450,000.00 | Estado: pendiente
+Nombre: Sofia Ramirez | Vencimiento: 2026-03-10 | Monto: 390,000.00 | Estado: pendiente
