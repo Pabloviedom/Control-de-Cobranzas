@@ -12,3 +12,4 @@ C:\Users\Pabloviedom\Documents\PROYECTO 5\obj\Debug\net10.0\refint\PROYECTO 5.dl
 C:\Users\Pabloviedom\Documents\PROYECTO 5\obj\Debug\net10.0\PROYECTO 5.pdb
 C:\Users\Pabloviedom\Documents\PROYECTO 5\obj\Debug\net10.0\PROYECTO 5.genruntimeconfig.cache
 C:\Users\Pabloviedom\Documents\PROYECTO 5\obj\Debug\net10.0\ref\PROYECTO 5.dll
+C:\Users\Pabloviedom\Documents\PROYECTO 5\obj\Debug\net10.0\PROYECTO 5.sourcelink.json

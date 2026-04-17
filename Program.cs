@@ -40,27 +40,27 @@ namespace ControlCobranzas
 
     class Program
     {
-        static void Main(string[] args)
-        {
-            string archivoCsv = "cobranzas.csv";
-            string archivoReporte = "reporte_cobranzas.txt";
+    static void Main(string[] args)
+{
+    string archivoCsv = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"..\..\..\cobranzas.csv"));
+    string archivoReporte = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, @"..\..\..\reporte_cobranzas.txt"));
 
-            List<Cobranza> registros = LeerCobranzasDesdeCsv(archivoCsv);
+    List<Cobranza> registros = LeerCobranzasDesdeCsv(archivoCsv);
 
-            if (registros.Count == 0)
-            {
-                Console.WriteLine("No se encontraron datos para procesar.");
-                return;
-            }
+    if (registros.Count == 0)
+    {
+        Console.WriteLine("No se encontraron datos para procesar.");
+        return;
+    }
 
-            ResumenCobranzas resumen = AnalizarCobranzas(registros);
+    ResumenCobranzas resumen = AnalizarCobranzas(registros);
 
-            MostrarResumen(resumen);
-            GenerarReporte(archivoReporte, resumen);
+    MostrarResumen(resumen);
+    GenerarReporte(archivoReporte, resumen);
 
-            Console.WriteLine();
-            Console.WriteLine("Reporte generado correctamente en: " + archivoReporte);
-        }
+    Console.WriteLine();
+    Console.WriteLine("Reporte generado correctamente en: " + archivoReporte);
+}
 
         static List<Cobranza> LeerCobranzasDesdeCsv(string nombreArchivo)
         {
